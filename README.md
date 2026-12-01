@@ -95,6 +95,20 @@ L'arbre n'a pas reculé parce qu'il produisait moins : la PAC payait l'hectare d
 
 [![Gain de l'agroforesterie](https://raw.githubusercontent.com/leclercbaptiste1085-hash/5-france-terre/master/sorties/6_agroforesterie.png)](https://github.com/leclercbaptiste1085-hash/5-france-terre)
 
+#### [Déclin ou plafonnement ? Le progrès technique de Gimpel à l'IA →](https://github.com/leclercbaptiste1085-hash/8-industrie)
+
+R · API Eurostat · séries longues de la Banque de France depuis 1890 · IFR
+
+La productivité commande à long terme les salaires, les taux et la valeur des entreprises. Pourquoi ralentit-elle depuis cinquante ans dans tous les pays avancés, et d'où pourrait venir un rebond ?
+
+| Productivité globale, zone euro | Chercheurs pour doubler les puces | Flamanville, devis puis coût final | Industrie dans la valeur ajoutée en France |
+|:-:|:-:|:-:|:-:|
+| **4,0 % → 0,4 % par an** (1950-73 puis 2005-19) | **× 18** depuis 1971 | **3,3 → 23,7 Md€** | **16,4 % → 11,2 %** |
+
+Le progrès technique ne s'effondre pas mais coûte de plus en plus cher, et le vrai déclin tient aux savoir-faire perdus faute de pratique. L'étude confronte la thèse de l'historien Jean Gimpel aux données, compare l'Europe aux cités grecques face à Rome et examine ce que l'intelligence artificielle change au pari de l'économie de la connaissance.
+
+[![Croissance de la productivité globale des facteurs par période](https://raw.githubusercontent.com/leclercbaptiste1085-hash/8-industrie/main/sorties/5_plafonnement_ptf.png)](https://github.com/leclercbaptiste1085-hash/8-industrie)
+
 **En préparation** : modèle de financement d'une centrale solaire (TRI, VAN, DSCR, scénarios).
 
 ---
