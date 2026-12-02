@@ -2,7 +2,7 @@
 
 **Data et pilotage financier** · contrôle de gestion · analyse financière · estimation de coûts
 
-Paris · disponible immédiatement · [LinkedIn](https://www.linkedin.com/in/baptiste-leclerc-4b8a34346) · leclercbaptiste1085@gmail.com
+Troyes · disponible immédiatement · [LinkedIn](https://www.linkedin.com/in/baptiste-leclerc-4b8a34346) · leclercbaptiste1085@gmail.com
 
 ---
 
@@ -18,7 +18,7 @@ Chez **EDF**, pendant six mois, comme estimateur de coûts en appui au contrôle
 
 | Formation | Expérience | Langues |
 |:--|:--|:--|
-| Master Économie Appliquée, mention Bien | EDF · estimation de coûts, contrôle de gestion | Anglais C1 |
+| Master Économie Appliquée, mention Bien | EDF · estimation de coûts, contrôle de gestion | Anglais B2 |
 | Économétrie, contrôle de gestion, analyse financière | DRFiP Lille · comptabilité et recouvrement | Espagnol B2 · Italien B2 |
 
 ---
