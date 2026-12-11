@@ -95,6 +95,20 @@ L'arbre n'a pas reculé parce qu'il produisait moins : la PAC payait l'hectare d
 
 [![Gain de l'agroforesterie](https://raw.githubusercontent.com/leclercbaptiste1085-hash/5-france-terre/master/sorties/6_agroforesterie.png)](https://github.com/leclercbaptiste1085-hash/5-france-terre)
 
+#### [Contrôle des coûts d'un programme aéronautique →](https://github.com/leclercbaptiste1085-hash/7-controle-couts-programme)
+
+R · Excel (rapport mensuel) · valeur acquise · Monte-Carlo · IFRS 15
+
+Au dix-huitième mois d'un programme au forfait de 48 M€, vendu 55 M€, que coûtera-t-il à terminaison et que rapportera-t-il encore ?
+
+| CPI / SPI | Estimation à terminaison (par lot) | EAC au P80 (risques) | Probabilité de perte |
+|:-:|:-:|:-:|:-:|
+| **0,90 / 0,86** | **51,5 M€** | **54,0 M€** | **8,5 %** |
+
+Le dépassement vient de l'ingénierie et le retard d'un fournisseur, deux problèmes qui n'appellent pas le même plan d'action. Les quatre formules d'EAC s'écartent de près de 7 M€, et le registre des risques simulé vingt mille fois justifie une provision de 2,5 M€.
+
+[![EAC simulée](https://raw.githubusercontent.com/leclercbaptiste1085-hash/7-controle-couts-programme/main/sorties/4_eac_monte_carlo.png)](https://github.com/leclercbaptiste1085-hash/7-controle-couts-programme)
+
 #### [Déclin ou plafonnement ? Le progrès technique de Gimpel à l'IA →](https://github.com/leclercbaptiste1085-hash/8-industrie)
 
 R · API Eurostat · séries longues de la Banque de France depuis 1890 · IFR
