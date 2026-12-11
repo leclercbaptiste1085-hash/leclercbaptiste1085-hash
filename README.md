@@ -109,7 +109,61 @@ Le progrès technique ne s'effondre pas mais coûte de plus en plus cher, et le 
 
 [![Croissance de la productivité globale des facteurs par période](https://raw.githubusercontent.com/leclercbaptiste1085-hash/8-industrie/main/sorties/5_plafonnement_ptf.png)](https://github.com/leclercbaptiste1085-hash/8-industrie)
 
-**En préparation** : modèle de financement d'une centrale solaire (TRI, VAN, DSCR, scénarios).
+#### [Financement de projet : centrale solaire de 50 MWc →](https://github.com/leclercbaptiste1085-hash/9-financement-centrale-solaire)
+
+Excel (modèle entièrement en formules) · Python (contrôle du modèle, sensibilités)
+
+Une centrale solaire financée à 75 % par la dette est-elle rentable pour l'actionnaire, et la banque sera-t-elle remboursée ?
+
+| TRI du projet | TRI de l'actionnaire | DSCR minimum | Coût complet (LCOE) |
+|:-:|:-:|:-:|:-:|
+| **7,47 %** | **13,46 %** | **1,42** (seuil 1,20) | **52 €/MWh** |
+
+L'effet de levier double presque le TRI de l'actionnaire, et le DSCR laisse de la marge aux prêteurs. Le prix de vente est la variable décisive : 10 % de prix en moins coûtent 3,4 points de TRI. Le classeur Excel, recalculé par Excel, donne les mêmes résultats que Python au centime.
+
+[![Sensibilités du TRI](https://raw.githubusercontent.com/leclercbaptiste1085-hash/9-financement-centrale-solaire/main/sorties/3_tornade.png)](https://github.com/leclercbaptiste1085-hash/9-financement-centrale-solaire)
+
+#### [Valorisation de Schneider Electric : DCF et comparables →](https://github.com/leclercbaptiste1085-hash/10-valorisation-schneider)
+
+Python (pandas) · Yahoo Finance · MEDAF, bêta, CMPC, multiples de marché
+
+Que vaut une action Schneider Electric, et pourquoi le marché la paie-t-il plus cher qu'un DCF prudent ?
+
+| CMPC (bêta 1,29) | Valeur DCF | Multiples des pairs | CMPC implicite dans le cours |
+|:-:|:-:|:-:|:-:|
+| **9,8 %** | **107 €** | **246 €** | **6,5 %** |
+
+Le cours (223 €) colle aux comparables mais vaut deux fois le DCF. Le DCF inversé montre que le marché suppose un risque bien plus faible ou une croissance plus longue, portée par l'électrification et les centres de données.
+
+[![Fourchettes de valeur](https://raw.githubusercontent.com/leclercbaptiste1085-hash/10-valorisation-schneider/main/sorties/1_terrain_de_football.png)](https://github.com/leclercbaptiste1085-hash/10-valorisation-schneider)
+
+#### [Portefeuille d'actions et risque de marché →](https://github.com/leclercbaptiste1085-hash/11-portefeuille-risque-marche)
+
+Python (numpy, pandas) · dix valeurs du CAC 40, 2016-2026 · Markowitz, VaR, Expected Shortfall
+
+Combien la diversification réduit-elle le risque, et une VaR calculée comme en banque tient-elle à l'épreuve des faits ?
+
+| Volatilité : un titre → portefeuille | VaR 99 % historique | VaR si la loi était normale | Dépassements observés / attendus |
+|:-:|:-:|:-:|:-:|
+| **26,8 % → 18,7 %** | **3,59 %** | **2,70 %** | **38 / 25** |
+
+Les queues épaisses rendent la loi normale trop optimiste, et le test de Kupiec rejette une VaR sur un an glissant, trop lente à réagir aux changements de régime comme en mars 2020.
+
+[![Backtest de la VaR](https://raw.githubusercontent.com/leclercbaptiste1085-hash/11-portefeuille-risque-marche/main/sorties/3_backtest_var.png)](https://github.com/leclercbaptiste1085-hash/11-portefeuille-risque-marche)
+
+#### [Risque de crédit : score, capital Bâle et provisions IFRS 9 →](https://github.com/leclercbaptiste1085-hash/12-risque-credit)
+
+Python (scikit-learn, scipy) · régression logistique · Bâle III IRB · IFRS 9
+
+Comment une banque décide-t-elle d'accorder un crédit, et combien de capital et de provisions ce crédit lui coûte-t-il ?
+
+| AUC (test) | Gini | Seuil d'octroi optimal | Densité des RWA |
+|:-:|:-:|:-:|:-:|
+| **0,79** | **0,59** | **PD < 21 %** | **95 %** |
+
+Le score classe bien les dossiers jamais vus, sans recourir au sexe ni à la nationalité. Le capital couvre la perte inattendue et la provision la perte attendue, ce qui explique que le capital baisse pour les dossiers les plus risqués.
+
+[![Classes de risque](https://raw.githubusercontent.com/leclercbaptiste1085-hash/12-risque-credit/main/sorties/2_classes_de_risque.png)](https://github.com/leclercbaptiste1085-hash/12-risque-credit)
 
 ---
 
